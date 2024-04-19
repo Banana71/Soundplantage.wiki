@@ -21,11 +21,11 @@ LCDEnabled=0
 Achtung ! Das weit verbreitete Arturia Keystep 37 kann leider kein Program Change Befehl senden 😢 Hier kann man nur die default performance.ini im Root Verzeichnis hören. Man kann aber jede ini-Datei aus dem Performance Verzeichnis in performance.ini umbenennen und in das Root Verzeichnis kopieren. So hat man die Möglichkeit einen einzigen Sound nach einem Kaltstart zu hören. 🙈   
 
 
-## - Hilfe ich weiß nicht mehr weiter....
-_"Ich habe mir einen miniDexed gebaut aber xyz funktioniert nicht, was soll ich tun?"_
+## - Hilfe, ich komme mit meinem miniDexed nicht mehr weiter....
+_"Ich habe mir einen miniDexed gebaut aber xy funktioniert nicht, was mache ich falsch?"_
 
-1. Stelle die Frage im Forum unter Diskussionen 
-2. Beschreibe ausführlich dein Setup (Welchen RPI, DAC, Display,...)
+1. Stelle die Frage im Forum unter Diskussionen. 
+2. Beschreibe ausführlich dein Setup (Welchen RPI, DAC, Display,...).
 3. Beschreibe was nicht funktioniert.
 4. Eine große Hilfe ist eine Kopie von deiner minidexed.ini. Kopiere die minidexed.ini auf deinen Rechner und benenne sie in minidexed.ini.txt um und ziehe die Datei auf deinem Browser (die Seite auf der du gerade die Frage im Forum stellst)
 Beispiel: [minidexed.ini.txt](https://github.com/Banana71/Soundplantage/files/15041011/minidexed.ini.txt)
