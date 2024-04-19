@@ -51,6 +51,7 @@ _"Ich habe mir einen miniDexed gebaut aber xyz funktioniert nicht, was soll ich 
 2. Beschreibe ausführlich dein Setup (Welchen RPI, DAC, Display,...)
 3. Beschreibe was nicht funktioniert.
 4. Eine große Hilfe ist eine Kopie von deiner minidexed.ini. Kopiere die minidexed.ini auf deinen Rechner und benenne sie in minidexed.ini.txt um und ziehe die Datei auf deinem Browser (die Seite auf der du gerade die Frage im Forum stellst)
+Beispiel: [minidexed.ini.txt](https://github.com/Banana71/Soundplantage/files/15041011/minidexed.ini.txt)
 5. Fotos, mache Fotos die sich auf deine Frage beziehen (Raspberry Pi, Lötverbindungen, DAC, Display, Encoder, Platine,...) und ziehe sie in das Textfeld. 
-[minidexed.ini.txt](https://github.com/Banana71/Soundplantage/files/15041011/minidexed.ini.txt)
+
 
