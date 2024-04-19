@@ -1,3 +1,26 @@
+## - minimal Setup 
+_"Ich haben einen Raspberry PI (2, 3, 3A, 4) und ein USB MIDI-Keyboard, wie kann ich den miniDexed einfach mal ausprobieren?"_
+
+1. Lade dir die aktuellste Version von miniDexed auf https://github.com/probonopd/MiniDexed/releases herunter.
+2. Entpacke das Zip-File und kopiere die Dateien auf eine FAT32 formatierten Micro SD-Karte.
+3. öffne die Datei "miniDexed Performances.pdf"
+4. Ändere in der minidexed.ini die folgenden 2 Zeilen:
+
+```
+#MIDI
+PerformanceSelectChannel=1
+# HD44780 LCD
+LCDEnabled=0
+```
+4. Stecke die Micro SD-Karte in den Raspberry Pi
+5. Verbinde den Audio Out des Raspberry Pi mit eine Eingang in deinem Mischpult (mit einem Kopfhörer direkt im RPi wird es sehr laut)
+6. Verbinde dein USB MIDI Keyboard mit den Raspberry Pi (USB-A), wähle den MIDI Kanal 1.
+7. Der Raspberry braucht jetzt Strom.
+8. Mit dem Program Change Befehl an deinem MIDI Keyboard kannst du die unterschiedlichen Klänge aufrufen.
+
+Achtung ! Das weit verbreitete Arturia Keystep 37 kann leider kein Program Change Befehl senden 😢 Hier kann man nur die default performance.ini im Root Verzeichnis hören. Man kann aber jede ini-Datei aus dem Performance Verzeichnis in performance.ini umbenennen und in das Root Verzeichnis kopieren. So hat man die Möglichkeit einen einzigen Sound nach einem Kaltstart zu hören. 🙈   
+
+
 ## - Die ersten 16 Noten nach einem Performancewechsel: 
 _"Bei vielen Performances klingen die ersten 16 Noten härter und im Stereobild weniger offen, warum?"_
 
@@ -22,24 +45,3 @@ _"Wie kann ich am einfachsten eine Performance erstellen?"_
 Mit der Hilfe von Dexed als Editor... Fortsetzung folgt!  ⏳ 
 
 
-## - minimal Setup 
-_"Ich haben einen Raspberry PI (2, 3, 3A, 4) und ein USB MIDI-Keyboard, wie kann ich den miniDexed einfach mal ausprobieren?"_
-
-1. Lade dir die aktuellste Version von miniDexed auf https://github.com/probonopd/MiniDexed/releases herunter.
-2. Entpacke das Zip-File und kopiere die Dateien auf eine FAT32 formatierten Micro SD-Karte.
-3. öffne die Datei "miniDexed Performances.pdf"
-4. Ändere in der minidexed.ini die folgenden 2 Zeilen:
-
-```
-#MIDI
-PerformanceSelectChannel=1
-# HD44780 LCD
-LCDEnabled=0
-```
-4. Stecke die Micro SD-Karte in den Raspberry Pi
-5. Verbinde den Audio Out des Raspberry Pi mit eine Eingang in deinem Mischpult (mit einem Kopfhörer direkt im RPi wird es sehr laut)
-6. Verbinde dein USB MIDI Keyboard mit den Raspberry Pi (USB-A), wähle den MIDI Kanal 1.
-7. Der Raspberry braucht jetzt Strom.
-8. Mit dem Program Change Befehl an deinem MIDI Keyboard kannst du die unterschiedlichen Klänge aufrufen.
-
-Achtung ! Das weit verbreitete Arturia Keystep 37 kann leider kein Program Change Befehl senden 😢 Hier kann man nur die default performance.ini im Root Verzeichnis hören. Man kann aber jede ini-Datei aus dem Performance Verzeichnis in performance.ini umbenennen und in das Root Verzeichnis kopieren. So hat man die Möglichkeit einen einzigen Sound nach einem Kaltstart zu hören. 🙈   
