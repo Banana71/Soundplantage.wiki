@@ -50,6 +50,13 @@ Außerdem könnt ihr die Velocity Werte von euerm Keyboard mit Hilfe von z.B. de
 Video 1:
 
 
+## - Leise Drum-Kits
+_"Warum sind die Drum-Kits so leise?_
+
+Fast alle Drum-Sounds die ich vom DX7 kannte waren drucklos und blass.
+Für den extra Punch habe ich die Drumsounds mit einer scharfen Attack programmiert und sie klingen auf einen niedrigeren Level aus. Da hilft nur etwas mehr Gain am Eingang vom Mischpult. (Die Tendenz geht ganz klar zu einem Zweit oder Dritt miniDexed im Setup, so kann man einen immer für DrumSounds reservieren)   
+
+
 ## - Sound Design with the miniDexed:
 _"Wie kann ich am einfachsten eine Performance erstellen?"_
 
