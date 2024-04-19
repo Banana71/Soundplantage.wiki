@@ -50,7 +50,7 @@ Außerdem könnt ihr die Velocity Werte von euerm Keyboard mit Hilfe von z.B. de
 Video 1:
 
 
-## - Leise Drum-Kits
+## - Quiet Drum-Kits
 _"Warum sind die Drum-Kits so leise?_
 
 Fast alle Drum-Sounds die ich vom DX7 kannte waren drucklos und blass.
