@@ -44,4 +44,13 @@ _"Wie kann ich am einfachsten eine Performance erstellen?"_
 
 Mit der Hilfe von Dexed als Editor... Fortsetzung folgt!  ⏳ 
 
+## - Hilfe ich weiß nicht mehr weiter....
+_"Ich habe mir einen miniDexed gebaut aber xyz funktioniert nicht, was soll ich tun?"_
+
+1. Stelle die Frage im Forum unter Diskussionen 
+2. Beschreibe ausführlich dein Setup (Welchen RPI, DAC, Display,...)
+3. Beschreibe was nicht funktioniert.
+4. Eine große Hilfe ist eine Kopie von deiner minidexed.ini. Kopiere die minidexed.ini auf deinen Rechner und benenne sie in minidexed.ini.txt um und ziehe die Datei auf deinem Browser (die Seite auf der du gerade die Frage im Forum stellst)
+5. Fotos, mache Fotos die sich auf deine Frage beziehen (Raspberry Pi, Lötverbindungen, DAC, Display, Encoder, Platine,...) und ziehe sie in das Textfeld. 
+[minidexed.ini.txt](https://github.com/Banana71/Soundplantage/files/15041011/minidexed.ini.txt)
 
