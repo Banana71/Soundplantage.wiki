@@ -1,4 +1,4 @@
-## - minimal Setup 
+## - miniDexed minimal Setup 
 _"Ich haben einen Raspberry PI (2, 3, 3A, 4) und ein USB MIDI-Keyboard, wie kann ich den miniDexed einfach mal ausprobieren?"_
 
 1. Lade dir die aktuellste Version von miniDexed auf https://github.com/probonopd/MiniDexed/releases herunter.
