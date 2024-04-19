@@ -13,3 +13,15 @@ Meine Performances habe ich mit Hilfe von einem Roland RD-300 programmiert. Das 
 Außerdem könnt ihr die Velocity Werte von euerm Keyboard mit Hilfe von z.B. der PC-Software MIDI-OX überprüfen.
 
 Video 1:
+
+### - Sound Design with the miniDexed:
+_"Wie kann ich am einfachsten eine Performance erstellen?"_
+
+JA
+
+### - minimal Setup 
+_"Ich haben einen Raspberry PI und ein USB MIDI-Keyboard, wie kann ich den miniDexed einfach mal ausprobieren?"_
+
+1. Lade dir die aktuellste Version von miniDexed auf https://github.com/probonopd/MiniDexed/releases herunter.
+2. Entpacke das Zip-File und kopiere die Dateien auf eine FAT32 formatierten Micro SD-Karte.
+3. Öffne die minidexed.ini und ändere folgende Zeilen:
