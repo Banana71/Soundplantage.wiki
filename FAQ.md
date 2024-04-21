@@ -64,6 +64,16 @@ Mit der Hilfe von Dexed als Editor... Fortsetzung folgt!  ⏳
 
 
 ## - LFO Speed in BPM
+_"Kann man die LFO Speed Werte in BPM umrechnen?"_
 
-LFO Speed 12    13       24     25     30
-BPM       116   127,7    118    124    149
+Nein, aber ich habe die ungefähren Werte ermittelt und in einer Tabelle geschrieben:
+
+Tabelle 1:
+LFO-Speed | 12 | 13 | 24 | 25 | 30
+-- | -- | -- | -- | -- | --
+BPM | 116 | 127,7 | 118 | 124 | 149
+
+
+
+
+
