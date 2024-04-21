@@ -63,4 +63,7 @@ _"Wie kann ich am einfachsten eine Performance erstellen?"_
 Mit der Hilfe von Dexed als Editor... Fortsetzung folgt!  ⏳ 
 
 
+## - LFO Speed in BPM
 
+LFO Speed 12    13       24     25     30
+BPM       116   127,7    118    124    149
