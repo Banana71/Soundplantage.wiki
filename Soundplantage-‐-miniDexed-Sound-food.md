@@ -1,14 +1,23 @@
 Welcome to the Soundplantage wiki!
 
 
-# How to Copy Performances to the SD Card
+## How to Copy Performances to the SD Card
 
-## **First, back up your data!**
+### **First, back up your data!**
+
+### Voices
 
 In the standalone version of Dexed, I organize the voices into banks. The formatting of these banks is explained in the miniDexed wiki:
 👉 [miniDexed Wiki – Voice Data (SYX Files)](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files)
 
-You can find the latest performances here:
+***
+
+### Performances
+👉 [miniDexed Wiki - Performance, all about Performances and Banks](https://github.com/probonopd/MiniDexed/wiki/Files#performanceini)
+
+How do you copy the current performances to the SD card
+
+You can find the latest miniDexed performances here:
 👉 [Soundplantage – Performances Download](https://github.com/Banana71/Soundplantage)
 
 1. On the GitHub page, click the green "<> Code" button, then choose "Download ZIP".
