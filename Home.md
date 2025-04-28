@@ -1,6 +1,6 @@
 Welcome to the Soundplantage wiki!
-![Lochraster miniDexed 177s](https://github.com/user-attachments/assets/89fede07-da06-49af-84be-411273fb5e3e)
 
+![Lochraster miniDexed 177s](https://github.com/user-attachments/assets/89fede07-da06-49af-84be-411273fb5e3e)
 
 ## How to Copy Performances to the SD Card
 
